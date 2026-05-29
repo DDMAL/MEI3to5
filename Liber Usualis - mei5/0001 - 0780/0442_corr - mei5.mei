@@ -1,4 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="m-0f9b8f0c-93e2-4e2c-a5ee-caff6b0efe3a" meiversion="5.0+Neumes"><meiHead xml:id="m-53608ba9-7c26-4bf3-9fb3-7a7f7fa62a8a">
     <fileDesc xml:id="m-d66166f3-e606-4b12-bcc1-de8357e7108a">
       <titleStmt xml:id="m-dabd40a0-5b2b-4d10-97de-9aa0e5f5ec9b">
@@ -8,8 +10,8 @@
     </fileDesc>
   </meiHead>
   <music xml:id="m-96d4b44d-35dc-476c-896a-e26ee9fbbe5b">
-    <facsimile xml:id="m-9329d6f4-e385-416a-a684-9be91e48078b">
-      <surface xml:id="m-097c7da9-53ff-4eb1-8683-1425581639d1">
+    <facsimile xml:id="m-9329d6f4-e385-416a-a684-9be91e48078b" type="transcription">
+      <surface xml:id="m-097c7da9-53ff-4eb1-8683-1425581639d1" lrx="1712" lry="2747">
         <graphic xml:id="m-49eacd90-a632-4f58-89e4-81a01b78f014" target="442_original_image.tiff" />
         <zone lry="949" lrx="386" xml:id="m-1f5b0e01-5278-4214-a723-3901a2d26df9" uly="896" ulx="368" />
         <zone lry="983" lrx="436" xml:id="m-baefdfde-3610-4b12-98f4-d1616628108f" uly="962" ulx="419" />
@@ -102,219 +104,219 @@
             <pb xml:id="m-292fe3d1-90e9-41ae-8b90-e0318e04241d" n="442" />
             <staff xml:id="m-8bb191d1-e1c0-41a5-abeb-0cbb569f005f" n="1">
               <layer xml:id="m-7df0328f-dff5-47cb-8af3-bb7739e846ed" n="1">
-                <sb xml:id="m-7f750480-8681-4f4f-85dd-6062e8a1ffbc" n="1" facs="m-3c714acd-d71e-4a83-bbeb-4c51472153ed" />
-                <clef xml:id="m-65fd0dd1-071b-4c3b-be8d-98b021a7455e" facs="m-1f5b0e01-5278-4214-a723-3901a2d26df9" shape="C" line="4" />
+                <sb xml:id="m-7f750480-8681-4f4f-85dd-6062e8a1ffbc" n="1" facs="#m-3c714acd-d71e-4a83-bbeb-4c51472153ed" />
+                <clef xml:id="m-65fd0dd1-071b-4c3b-be8d-98b021a7455e" facs="#m-1f5b0e01-5278-4214-a723-3901a2d26df9" shape="C" line="4" />
                 <syllable xml:id="m-f0bd50d5-ef01-4c93-ab23-07aaf14a842f">
-                  <neume facs="m-baefdfde-3610-4b12-98f4-d1616628108f" type="punctum" xml:id="m-72adb3b7-692a-48f7-aa4c-973e76dd3a63">
+                  <neume facs="#m-baefdfde-3610-4b12-98f4-d1616628108f" type="punctum" xml:id="m-72adb3b7-692a-48f7-aa4c-973e76dd3a63">
                     <nc xml:id="m-f7574a3e-3b49-4555-ad06-3c3fa1262f88" pname="g" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-ec544da6-4ec8-4c14-91d1-d3d70c112f8b">
-                  <neume facs="m-e95e97fc-1a4e-4f36-9e23-1b89dc6c1f7c" type="punctum" xml:id="m-419a2782-16cc-402b-9f92-4d1930f0740c">
+                  <neume facs="#m-e95e97fc-1a4e-4f36-9e23-1b89dc6c1f7c" type="punctum" xml:id="m-419a2782-16cc-402b-9f92-4d1930f0740c">
                     <nc xml:id="m-e9ce9501-e9c7-446e-83c2-97fcb40788d6" pname="a" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-ecf1afa6-3ce6-4e96-896c-178b1d89795c">
-                  <neume facs="m-0bd27240-36cd-49e7-86b3-8f6917b70420" type="punctum" xml:id="m-48be2da7-28cb-4b89-91c6-ba8eeb99225f">
+                  <neume facs="#m-0bd27240-36cd-49e7-86b3-8f6917b70420" type="punctum" xml:id="m-48be2da7-28cb-4b89-91c6-ba8eeb99225f">
                     <nc xml:id="m-4de520b0-c750-483d-ae71-9f20c323d1dd" pname="c" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-0c24f961-7650-4dc5-a37a-771458f0bcd6">
-                  <neume facs="m-32504970-d101-4b18-b039-c3b6bc44736d" type="punctum" xml:id="m-1553c333-b550-401d-9295-2e74d01daffa">
+                  <neume facs="#m-32504970-d101-4b18-b039-c3b6bc44736d" type="punctum" xml:id="m-1553c333-b550-401d-9295-2e74d01daffa">
                     <nc xml:id="m-00079891-7fa1-443d-ad6d-0f0dd2c738ab" pname="b" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-739d8c8c-e925-4d7a-a713-3875bf0d5d37">
-                  <neume facs="m-e23e4b8b-f041-4e56-a689-bbafccc5a670" type="punctum" xml:id="m-dfc8ec9d-bb1a-4d49-8c79-6f058480a4c1">
+                  <neume facs="#m-e23e4b8b-f041-4e56-a689-bbafccc5a670" type="punctum" xml:id="m-dfc8ec9d-bb1a-4d49-8c79-6f058480a4c1">
                     <nc xml:id="m-df11081a-e66a-41a7-a58f-2506cc99871b" pname="c" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-0765853b-b5ca-4336-be6a-598150980022">
-                  <neume facs="m-1e1ecd78-5f87-4b12-b875-b39566585fa8" type="punctum" xml:id="m-e50a9eea-a8ad-46f1-97fb-e4119b5ae427">
+                  <neume facs="#m-1e1ecd78-5f87-4b12-b875-b39566585fa8" type="punctum" xml:id="m-e50a9eea-a8ad-46f1-97fb-e4119b5ae427">
                     <nc xml:id="m-5033b347-b825-4d06-941e-705c9b552614" pname="d" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-6efac099-0f45-4fd8-a2d7-8da0980c4f5f">
-                  <neume facs="m-e1d06167-de4b-43c4-95a5-7ef89fa7e5c4" type="clivis" xml:id="m-ad97ecf4-dcbd-4a13-a389-082e89368959">
+                  <neume facs="#m-e1d06167-de4b-43c4-95a5-7ef89fa7e5c4" type="clivis" xml:id="m-ad97ecf4-dcbd-4a13-a389-082e89368959">
                     <nc xml:id="m-c1a43653-a678-4605-bfd8-ea024443f8f5" pname="c" oct="4" />
                     <nc xml:id="m-e6229206-fbe1-4ac6-9549-61394da55b0f" pname="b" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-54fd0291-53ce-4c14-8801-ef163ac28407">
-                  <neume facs="m-38e44e4d-656e-43e5-b783-71157ee5ece9" type="punctum" xml:id="m-a80a08d1-4283-487e-8190-2b6e14c6f0cb">
+                  <neume facs="#m-38e44e4d-656e-43e5-b783-71157ee5ece9" type="punctum" xml:id="m-a80a08d1-4283-487e-8190-2b6e14c6f0cb">
                     <nc xml:id="m-11f823bf-36e7-4540-98d5-db654f49faa0" pname="g" oct="3">
                       <signifLet xml:id="m-4fc40da8-9397-4447-a390-79b0e7dde10c" />
                     </nc>
                   </neume>
                 </syllable>
-                <divLine xml:id="m-10673f12-6df4-4326-993b-6094153b47cb" facs="m-15ac1de0-9fed-460c-a163-8f22db1476b2" form="maior" />
+                <divLine xml:id="m-10673f12-6df4-4326-993b-6094153b47cb" facs="#m-15ac1de0-9fed-460c-a163-8f22db1476b2" form="maior" />
                 <syllable xml:id="m-281b0151-3fb1-450d-902e-d4250f1ba7ec">
-                  <neume facs="m-a8e7c714-cca8-47de-9fc6-d59f10c38efb" type="punctum" xml:id="m-6612001b-77fb-481b-9994-6bdfe8f12031">
+                  <neume facs="#m-a8e7c714-cca8-47de-9fc6-d59f10c38efb" type="punctum" xml:id="m-6612001b-77fb-481b-9994-6bdfe8f12031">
                     <nc xml:id="m-b60c8044-00d8-4c90-8212-64d89f202d69" pname="g" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-ccae91b1-6ccf-44dc-a3f2-35334ff6c46a">
-                  <neume facs="m-e59412ad-4869-43e6-ac59-058c83a35323" type="punctum" xml:id="m-d99a2423-df33-449b-bdd4-66094bcf14f7">
+                  <neume facs="#m-e59412ad-4869-43e6-ac59-058c83a35323" type="punctum" xml:id="m-d99a2423-df33-449b-bdd4-66094bcf14f7">
                     <nc xml:id="m-2910ecbc-edab-4365-8e1a-aa5e9649bb1c" pname="b" oct="3"><episema xml:id="m-466d6d6d-42ec-4772-a782-06207c3bb79f" form="v" /></nc>
                   </neume>
                 </syllable>
                 <syllable xml:id="m-bc095e06-ebc2-4a24-819f-9d838bda5002">
-                  <neume facs="m-7b963935-2425-4f7c-a58e-0667c16de1e8" type="punctum" xml:id="m-8cffd729-5133-4b03-b0e7-1d83d6f10946">
+                  <neume facs="#m-7b963935-2425-4f7c-a58e-0667c16de1e8" type="punctum" xml:id="m-8cffd729-5133-4b03-b0e7-1d83d6f10946">
                     <nc xml:id="m-12bae52d-b704-4e6b-a7d3-ab74f2b2476b" pname="b" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-dd7c2672-e143-49c9-a596-58bdacf144b3">
-                  <neume facs="m-86620f62-ca46-42ec-8b3b-5dd3af977bb3" type="punctum" xml:id="m-0364e631-7f4d-48a2-b3b9-82cbb14cf332">
+                  <neume facs="#m-86620f62-ca46-42ec-8b3b-5dd3af977bb3" type="punctum" xml:id="m-0364e631-7f4d-48a2-b3b9-82cbb14cf332">
                     <nc xml:id="m-a64eaebf-5d16-427a-a1e5-39fabf132480" pname="a" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-db01138b-ac2d-4e00-ba09-6d2b7ef093ac">
-                  <neume facs="m-dac2623c-1224-45fa-87be-3d3620a941b2" type="punctum" xml:id="m-fdd246ce-4ced-4f50-99d5-0810302ada45">
+                  <neume facs="#m-dac2623c-1224-45fa-87be-3d3620a941b2" type="punctum" xml:id="m-fdd246ce-4ced-4f50-99d5-0810302ada45">
                     <nc xml:id="m-dd520a75-736b-4ac9-b85f-19fd90581032" pname="c" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-56e129e8-1daf-40fd-b64e-699e38ffc537">
-                  <neume facs="m-61862967-70ad-4bd0-aa87-ab51790744b7" type="punctum" xml:id="m-46af7dc1-4a3f-44f6-b803-f9dc41ff16e3">
+                  <neume facs="#m-61862967-70ad-4bd0-aa87-ab51790744b7" type="punctum" xml:id="m-46af7dc1-4a3f-44f6-b803-f9dc41ff16e3">
                     <nc xml:id="m-a3ee3a0e-8d4f-42b9-ad7b-87d5a424b45e" pname="b" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-3b99917a-a48e-4a02-a23d-36e5b60c7ed8">
-                  <neume facs="m-bd347ef7-a323-4105-bdb0-6a07f0ef60c8" type="punctum" xml:id="m-834a6c39-63f6-4acd-86c1-3d1b0edce09a">
+                  <neume facs="#m-bd347ef7-a323-4105-bdb0-6a07f0ef60c8" type="punctum" xml:id="m-834a6c39-63f6-4acd-86c1-3d1b0edce09a">
                     <nc xml:id="m-04057b34-1373-44c0-8857-9d2f2899676e" pname="g" oct="3"><episema xml:id="m-7ada990e-d6a6-40d6-9b48-e403690d2831" form="v" /></nc>
                   </neume>
                 </syllable>
                 <syllable xml:id="m-a4a1b7c5-b7fb-45c5-9194-5a6f591a1fec">
-                  <neume facs="m-c1add917-083c-4823-8ac1-ecfb6ed82b50" type="punctum" xml:id="m-feeb7d00-8f66-4a7e-9c2f-34999355b810">
+                  <neume facs="#m-c1add917-083c-4823-8ac1-ecfb6ed82b50" type="punctum" xml:id="m-feeb7d00-8f66-4a7e-9c2f-34999355b810">
                     <nc xml:id="m-c2f3ccee-5933-4055-8a27-8f2b716124b5" pname="e" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-4b8f3cb1-51a4-4c06-b1d3-062c76e04034">
-                  <neume facs="m-1484c4c5-8f39-4f67-a9c5-da67c34604ee" type="podatus" xml:id="m-71d01c09-5474-4253-a6bb-1e28d067c888">
+                  <neume facs="#m-1484c4c5-8f39-4f67-a9c5-da67c34604ee" type="podatus" xml:id="m-71d01c09-5474-4253-a6bb-1e28d067c888">
                     <nc xml:id="m-de0e6103-a472-41f2-93bb-8aac55c34138" pname="f" oct="3" />
                     <nc xml:id="m-edf87fa3-5c71-4713-bf97-e3654d261a3e" pname="g" oct="3" />
                   </neume>
                 </syllable>
-                <custos xml:id="m-1abbfa65-9441-47a9-8f9f-4742a1a5579e" facs="m-352e9fcf-5f72-4b24-8aa0-28874ced1489" pname="g" oct="3" />
-                <sb xml:id="m-e8ff459c-a926-466b-bf1f-2cc624e8cf2c" n="2" facs="m-b220b87c-cc75-4b59-b6fa-5f269d3725cc" />
-                <clef xml:id="m-d1b483d1-2ca8-4632-9626-c6cc28b955cb" facs="m-a132f795-3cd0-4f1f-b633-615d1def44d8" shape="C" line="4" />
+                <custos xml:id="m-1abbfa65-9441-47a9-8f9f-4742a1a5579e" facs="#m-352e9fcf-5f72-4b24-8aa0-28874ced1489" pname="g" oct="3" />
+                <sb xml:id="m-e8ff459c-a926-466b-bf1f-2cc624e8cf2c" n="2" facs="#m-b220b87c-cc75-4b59-b6fa-5f269d3725cc" />
+                <clef xml:id="m-d1b483d1-2ca8-4632-9626-c6cc28b955cb" facs="#m-a132f795-3cd0-4f1f-b633-615d1def44d8" shape="C" line="4" />
                 <syllable xml:id="m-433c8176-dad7-4155-839a-da015016470d">
-                  <neume facs="m-723f08b4-52f4-43f9-ab7b-d6f2a087cc92" type="punctum" xml:id="m-edde055c-9174-4d78-8d64-bfa6fb172ade">
+                  <neume facs="#m-723f08b4-52f4-43f9-ab7b-d6f2a087cc92" type="punctum" xml:id="m-edde055c-9174-4d78-8d64-bfa6fb172ade">
                     <nc xml:id="m-61f5833c-4222-4330-97d4-c8008df88340" pname="g" oct="3"><episema xml:id="m-9a2eca8b-5e0f-4569-8f76-e470879bf41d" form="v" /></nc>
                   </neume>
                 </syllable>
-                <divLine xml:id="m-9e59aa42-737b-47b4-91b1-e5d324a297d6" facs="m-8c940b28-7b2c-4807-b82b-4fd4d28f91af" form="minima" />
+                <divLine xml:id="m-9e59aa42-737b-47b4-91b1-e5d324a297d6" facs="#m-8c940b28-7b2c-4807-b82b-4fd4d28f91af" form="minima" />
                 <syllable xml:id="m-7e50ca40-15de-4b96-a769-4eb50d8818af">
-                  <neume facs="m-c0435876-4a6c-40d2-adff-78a6fca453e2" type="punctum" xml:id="m-2504023b-0355-4e65-9093-a0e06dfe9b9a">
+                  <neume facs="#m-c0435876-4a6c-40d2-adff-78a6fca453e2" type="punctum" xml:id="m-2504023b-0355-4e65-9093-a0e06dfe9b9a">
                     <nc xml:id="m-14c7bc5f-21ea-4159-a0a7-ee390e0cde74" pname="a" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-6f3eefef-702d-4651-8142-5fa64940732f">
-                  <neume facs="m-54cfc5cb-695e-4e16-83b3-f8c8c297da8c" type="cephalicus" xml:id="m-6823ec48-4736-4213-b489-9c6ad57e525a">
+                  <neume facs="#m-54cfc5cb-695e-4e16-83b3-f8c8c297da8c" type="cephalicus" xml:id="m-6823ec48-4736-4213-b489-9c6ad57e525a">
                     <nc xml:id="m-b5891f4c-2a98-4c51-897e-2bee46579407" pname="g" oct="3" />
                     <nc xml:id="m-45458be0-7d96-4a34-b0f6-8f9f690ff45d" pname="f" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-a65895bc-4b3c-4ecc-b29d-9d3c81813ab0">
-                  <neume facs="m-52b01f6f-355b-4048-ad59-d29f6267e0bf" type="punctum" xml:id="m-ea666f83-562a-453e-af41-e3c2802e19bb">
+                  <neume facs="#m-52b01f6f-355b-4048-ad59-d29f6267e0bf" type="punctum" xml:id="m-ea666f83-562a-453e-af41-e3c2802e19bb">
                     <nc xml:id="m-1d0e1ecd-5d91-4d47-a46b-dfca2644b1bd" pname="g" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-4d821491-8866-460c-aaee-f07e15dc9935">
-                  <neume facs="m-ef1c629a-f65d-4d64-a71e-511b76960e4f" type="clivis" xml:id="m-3a41c381-b9a3-4f26-9131-ae59753558d8">
+                  <neume facs="#m-ef1c629a-f65d-4d64-a71e-511b76960e4f" type="clivis" xml:id="m-3a41c381-b9a3-4f26-9131-ae59753558d8">
                     <nc xml:id="m-58deff29-3c67-4af9-957a-3ee733fa53d0" pname="g" oct="3" />
                     <nc xml:id="m-1e598be4-7eab-47cb-a163-6d5f33de43c7" pname="f" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-1d0f7df5-de7b-406a-8f77-fff6504f779d">
-                  <neume facs="m-e6b415d1-e9c4-40b1-b391-50444b68abe6" type="punctum" xml:id="m-9a24b494-37c3-4e29-81a6-f0524a20f710">
+                  <neume facs="#m-e6b415d1-e9c4-40b1-b391-50444b68abe6" type="punctum" xml:id="m-9a24b494-37c3-4e29-81a6-f0524a20f710">
                     <nc xml:id="m-838b6a36-6e51-4957-b40b-418683fe70e6" pname="e" oct="3">
                       <signifLet xml:id="m-962b1eda-a5fb-4a8c-b793-1941f093d44d" />
                     </nc>
                   </neume>
                 </syllable>
                 <syllable xml:id="m-45252e73-bf46-4f1b-b6f3-eec0b6655c22">
-                  <neume facs="m-18bca96e-9292-4f51-ab53-edc860e0431c" type="punctum" xml:id="m-03f00898-a8fb-49c5-80a2-ee0604233fb5">
+                  <neume facs="#m-18bca96e-9292-4f51-ab53-edc860e0431c" type="punctum" xml:id="m-03f00898-a8fb-49c5-80a2-ee0604233fb5">
                     <nc xml:id="m-908798ce-e38e-4360-8be5-4e6e9df6cfc7" pname="e" oct="3">
                       <signifLet xml:id="m-f326b410-a620-4c2a-b07b-12b469a0541f" />
                     </nc>
                   </neume>
                 </syllable>
-                <divLine xml:id="m-9bc21e8e-c451-4dc4-9d9d-433ca00bc204" facs="m-5c3329cd-40a5-41ed-ac69-99e0b1480f92" form="finalis" />
+                <divLine xml:id="m-9bc21e8e-c451-4dc4-9d9d-433ca00bc204" facs="#m-5c3329cd-40a5-41ed-ac69-99e0b1480f92" form="finalis" />
                 <syllable xml:id="m-17b3973c-9550-45b8-b8d3-d969ee828e5c">
-                  <neume facs="m-04cf1c70-f9ca-4300-9885-3514ae2ff325" type="punctum" xml:id="m-26e87880-db4e-4a04-ac1e-1b74821d3cab">
+                  <neume facs="#m-04cf1c70-f9ca-4300-9885-3514ae2ff325" type="punctum" xml:id="m-26e87880-db4e-4a04-ac1e-1b74821d3cab">
                     <nc xml:id="m-ef8a339d-aa2a-4254-9364-bbf2946dee9b" pname="c" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-5c5dafd7-c667-4103-b3da-c2efc6217faf">
-                  <neume facs="m-557a4e1f-f138-46c6-ac52-b425e77f8db3" type="punctum" xml:id="m-abf382f1-5dab-4ba1-acb0-218aad3dfcd7">
+                  <neume facs="#m-557a4e1f-f138-46c6-ac52-b425e77f8db3" type="punctum" xml:id="m-abf382f1-5dab-4ba1-acb0-218aad3dfcd7">
                     <nc xml:id="m-e265376f-2577-4583-a7de-3becbe8c9307" pname="a" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-7e28084e-9071-4acf-bde8-24161549379f">
-                  <neume facs="m-a77fd4d0-4357-463d-9f10-1b04d3a9d432" type="punctum" xml:id="m-fb88133d-a0c4-47b9-8f8c-8f45e4b60107">
+                  <neume facs="#m-a77fd4d0-4357-463d-9f10-1b04d3a9d432" type="punctum" xml:id="m-fb88133d-a0c4-47b9-8f8c-8f45e4b60107">
                     <nc xml:id="m-12e8555a-dd04-4aa3-bee8-e4abb4f7df20" pname="c" oct="4" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-758e663f-595e-4b42-af77-2cb1c540ca64">
-                  <neume facs="m-c8086fc2-f78f-4cb1-9798-21eb9637aa34" type="punctum" xml:id="m-688b8450-c494-4a4a-89ea-a23387f780ce">
+                  <neume facs="#m-c8086fc2-f78f-4cb1-9798-21eb9637aa34" type="punctum" xml:id="m-688b8450-c494-4a4a-89ea-a23387f780ce">
                     <nc xml:id="m-6c3b2424-c96f-4eca-9966-6a4795b47360" pname="b" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-aa31ba0d-ea09-4d6e-b743-49c865fe942c">
-                  <neume facs="m-4a7dc47a-5f07-44ae-b0aa-d2430fa8b67a" type="punctum" xml:id="m-5fb9a1be-feb9-449f-83ac-a0bb74194273">
+                  <neume facs="#m-4a7dc47a-5f07-44ae-b0aa-d2430fa8b67a" type="punctum" xml:id="m-5fb9a1be-feb9-449f-83ac-a0bb74194273">
                     <nc xml:id="m-4ece693d-19cc-449c-b96d-1331680de03c" pname="a" oct="3" />
                   </neume>
                 </syllable>
                 <syllable xml:id="m-4b19f9c7-6a64-41e1-9d1e-1d61884a93c1">
-                  <neume facs="m-eaead0a0-8b86-4007-8040-115f7ea8777f" type="punctum" xml:id="m-29f5c7bb-61ae-49a2-9043-69fa63fbcfef">
+                  <neume facs="#m-eaead0a0-8b86-4007-8040-115f7ea8777f" type="punctum" xml:id="m-29f5c7bb-61ae-49a2-9043-69fa63fbcfef">
                     <nc xml:id="m-11543c2b-989b-47d4-9bbf-59ff0f8ade99" pname="g" oct="3">
                       <signifLet xml:id="m-702cac33-c1ae-44ea-bc6a-1973ac26b59a" />
                     </nc>
                   </neume>
                 </syllable>
-                <divLine xml:id="m-dfdfa7dd-da37-4593-9548-f2eab1dd8a29" facs="m-aa8ef91c-6d40-414e-b5b2-53ef4563279c" form="finalis" />
+                <divLine xml:id="m-dfdfa7dd-da37-4593-9548-f2eab1dd8a29" facs="#m-aa8ef91c-6d40-414e-b5b2-53ef4563279c" form="finalis" />
               </layer>
             </staff>
             <div xml:id="m-7768c851-c64c-4de3-8612-c32dc23dad79">
               <lg xml:id="m-58344129-d3e2-4e7e-9419-d8b2fa8fccd6">
-                <l xml:id="m-81f3d1ee-ed67-4258-8a53-fbc00e3a8a7f" facs="m-4efc0a94-03df-496b-94c2-4bae159416f3">296</l>
-                <l xml:id="m-e708ad1b-76aa-4e37-8a2d-cd4499aadf0b" facs="m-5d3df3c8-3d85-4a25-90e4-92a5b4d7054c">thursday at vesper</l>
-                <l xml:id="m-20fb8556-27e7-4e23-9139-ce3ca823da29" facs="m-5ebe7eb1-8f71-4e35-92ea-b025af7c526f">qui fecit caelo in intellect quoniam in aeternum misericordia</l>
-                <l xml:id="m-034b7ec8-f5d4-448a-85fc-daf32169f7ae" facs="m-e4f408ed-0443-42dc-b670-37402a450cb0">anus</l>
-                <l xml:id="m-db28ebf6-869a-4669-bfde-bba7794ca654" facs="m-63d0c984-2d45-4611-b0a8-d59d140d6c56">cordi anus</l>
-                <l xml:id="m-1a7fe897-f1cd-4eaa-9803-8402e1472c25" facs="m-fca17871-b1cc-4910-bb1d-4643d49b8f80">qui fecit luminary magna quoniam in aeternum misericordia</l>
-                <l xml:id="m-704b3cb5-63ec-4cbd-92f1-321bc2337696" facs="m-f872970d-0b1c-4657-98bc-7e62cb9c7c46">anus</l>
-                <l xml:id="m-97716561-7852-42c7-baaa-33a35695068c" facs="m-565a7826-52c3-4fa4-9f69-843c5e543b85">solem in potestatem dial quoniam in aeternum misericordia</l>
-                <l xml:id="m-3cc2cf74-9c1a-44d4-a880-e4f4b491b0b7" facs="m-5be48f1d-ba24-40c3-80a5-08946d40ac72">a</l>
-                <l xml:id="m-ade4643f-7fb2-4255-8d49-dbe8c324b6e9" facs="m-d61f915f-8125-4e80-98cf-298df08d48f6">latam et stellas in potestatem hostis quoniam in aeternum</l>
-                <l xml:id="m-cc66e7f8-2df5-4e80-a68d-3d309b064c04" facs="m-83cc99fa-1388-4f13-a99a-8ab96967bdb5">misericordia anus</l>
-                <l xml:id="m-fe7cf34a-cf97-4d56-9e81-97948e400e40" facs="m-90574853-2a09-419e-8ef3-cb815f1fb8af">10. doria patris et filio et spiritus sanctos</l>
-                <l xml:id="m-affca338-5a06-47d7-9ef7-fb2d9e1d23db" facs="m-1a132750-8cbc-4ddd-bf26-40c0f6edd4df">he sicut erat in principio et none et simper et in saecula specu</l>
-                <l xml:id="m-852a365f-7c07-4b88-b999-7c0834363a88" facs="m-f9840474-e105-4269-a0aa-73866d1fb84b">forum amend</l>
-                <l xml:id="m-35941024-118a-468e-aedf-a42526e44e1d" facs="m-29a809ea-3c8e-4865-b028-2e9e2b9e8b6d">fhdoemini dominos quia in humiliate no</l>
-                <l xml:id="m-c2878d36-3574-4f58-90f9-84811c5e434d" facs="m-72ea9909-073e-4be7-bb57-85c59bc98c4f">star memor fact nostril e u o u a e</l>
-                <l xml:id="m-b9e3a7ae-14cf-4a0a-ab91-f861daba5712" facs="m-0d0fab11-f18d-4b1f-9386-41ef6d162bcd">i percussit aegyptum cum primogenitls eorum quoniam in</l>
-                <l xml:id="m-e7ef5d6e-a387-4140-8b80-7424bde8f698" facs="m-2bc213e3-a5f9-49a0-a4d3-8c9fcdee4d7a">aeternum misericordia anus</l>
-                <l xml:id="m-705cb6b6-2c8a-42e2-95be-685da4c8ad7a" facs="m-fc68d3e6-3f14-4b53-9e36-84973ed88c48">qui edixit israel de medio coram quoniam in aeternum mile</l>
-                <l xml:id="m-4178c0bd-da2c-4a4b-bbd1-7cae0075e7bb" facs="m-102adf27-ebc5-4b8e-8ca1-06ad61e11b43">discordia just</l>
-                <l xml:id="m-d3e5bc78-8687-4446-953c-869ba35ec34f" facs="m-c4c680ee-f327-41c6-baaf-bc69b4ee0721">in manu potentis et brachio exealso quoniam in aeternum</l>
-                <l xml:id="m-c752d320-97f9-4fcb-a13d-4a5d37463883" facs="m-22358c54-b3c7-4db9-9771-e40bf33ab27c">misericordia anus</l>
-                <l xml:id="m-a974323a-b49e-49ac-9a42-4210792714ef" facs="m-4dd64292-48fa-4e99-b0e9-a8dc322d47e1">qui divisi mare fabrum in divisions quoniam in aeternum</l>
-                <l xml:id="m-beacbf19-73d1-442a-8633-913654594d80" facs="m-ade2325f-eb1b-487b-b190-f6b3168dec70">misericordia anus</l>
-                <l xml:id="m-6e7f0eeb-6233-43f3-bc60-cddd733f4876" facs="m-6c05e220-6e5f-4715-87be-60c5a20984de">et edixit israel per medium opus quoniam in aeternum miseri</l>
-                <l xml:id="m-05cc3a9f-7ec4-4f86-896b-9db577cfb0f1" facs="m-e21dc826-2bd7-4e9b-bb91-22f8622ae21d">cordi anus</l>
-                <l xml:id="m-c16ed71d-0b75-4b78-8ad9-c21a68837938" facs="m-bed1f65e-01ad-4b97-9b67-cb9f90b8ce24">et excussit pharaonem et virtutem remus in mari rdbro:*quoniam</l>
-                <l xml:id="m-5d61443b-c67c-42f0-bbcf-c76e8e45319b" facs="m-20e84db5-4878-4545-9c23-be642068e987">in aeternum mbericordia anus</l>
-                <l xml:id="m-6b3ec43d-57f0-4b07-9b89-9dc2cd202f74" facs="m-cec00454-1a25-4fe1-85b9-37c3529c8cf9">qui traduxit populum sum per ademptum quoniam in aster</l>
-                <l xml:id="m-b67ed25d-bb42-45dd-a20e-e4fa2686c359" facs="m-3a09076a-4a6c-4a3f-a9b8-5bafc985f737">num misericordia anus</l>
-                <l xml:id="m-4e2ec387-7d9d-492f-b844-f747d2997365" facs="m-78fe9958-448f-47cd-9a57-ba3c552b2ae6">qui percussit rages mggnos:*quoniam in aeternum misericordia</l>
-                <l xml:id="m-66e6685c-128b-40f1-8bca-ff86d659474e" facs="m-9aca6829-0dfc-4d42-b722-d88fa9fbde76">anus</l>
-                <l xml:id="m-e60c4bce-1e73-442f-8284-09cdff4c63d7" facs="m-bcb34f2a-1833-4580-aee6-afb850bf48fd">et accidit rages fdrtes:*quoniam in aeternum misericordia anus</l>
-                <l xml:id="m-586d4ade-9b3d-47f9-8701-0c5a46087b59" facs="m-04b8a760-edf8-4080-a6ea-75e5b0646de9">10. seton regem amorrhaeorum quoniam in aeternum miseri</l>
-                <l xml:id="m-07d97902-03a1-415d-80f8-109e5ec90e39" facs="m-d2d308c5-d1ba-4359-b3a3-6602c0d2d475">cordi anus</l>
-                <l xml:id="m-f03a0c26-f466-4a4a-8ea2-c1078280cb77" facs="m-513e26cd-cc6c-45ad-acf8-91e92bb3afba">he et o rage bean quoniam in aeternum misericordia jab</l>
-                <l xml:id="m-b9380839-a15f-489f-bd90-2e736093c492" facs="m-0ecc3d81-5091-482f-a469-c63534c518ff">he et dedit terram eorum haer6ditatem quoniam in aeternum</l>
-                <l xml:id="m-0b157d27-39dd-4c87-ad26-8e7d36104d90" facs="m-12419599-4fbb-4a16-88b0-e9a4ac8ecd49">misericordia just</l>
+                <l xml:id="m-81f3d1ee-ed67-4258-8a53-fbc00e3a8a7f" facs="#m-4efc0a94-03df-496b-94c2-4bae159416f3">296</l>
+                <l xml:id="m-e708ad1b-76aa-4e37-8a2d-cd4499aadf0b" facs="#m-5d3df3c8-3d85-4a25-90e4-92a5b4d7054c">thursday at vesper</l>
+                <l xml:id="m-20fb8556-27e7-4e23-9139-ce3ca823da29" facs="#m-5ebe7eb1-8f71-4e35-92ea-b025af7c526f">qui fecit caelo in intellect quoniam in aeternum misericordia</l>
+                <l xml:id="m-034b7ec8-f5d4-448a-85fc-daf32169f7ae" facs="#m-e4f408ed-0443-42dc-b670-37402a450cb0">anus</l>
+                <l xml:id="m-db28ebf6-869a-4669-bfde-bba7794ca654" facs="#m-63d0c984-2d45-4611-b0a8-d59d140d6c56">cordi anus</l>
+                <l xml:id="m-1a7fe897-f1cd-4eaa-9803-8402e1472c25" facs="#m-fca17871-b1cc-4910-bb1d-4643d49b8f80">qui fecit luminary magna quoniam in aeternum misericordia</l>
+                <l xml:id="m-704b3cb5-63ec-4cbd-92f1-321bc2337696" facs="#m-f872970d-0b1c-4657-98bc-7e62cb9c7c46">anus</l>
+                <l xml:id="m-97716561-7852-42c7-baaa-33a35695068c" facs="#m-565a7826-52c3-4fa4-9f69-843c5e543b85">solem in potestatem dial quoniam in aeternum misericordia</l>
+                <l xml:id="m-3cc2cf74-9c1a-44d4-a880-e4f4b491b0b7" facs="#m-5be48f1d-ba24-40c3-80a5-08946d40ac72">a</l>
+                <l xml:id="m-ade4643f-7fb2-4255-8d49-dbe8c324b6e9" facs="#m-d61f915f-8125-4e80-98cf-298df08d48f6">latam et stellas in potestatem hostis quoniam in aeternum</l>
+                <l xml:id="m-cc66e7f8-2df5-4e80-a68d-3d309b064c04" facs="#m-83cc99fa-1388-4f13-a99a-8ab96967bdb5">misericordia anus</l>
+                <l xml:id="m-fe7cf34a-cf97-4d56-9e81-97948e400e40" facs="#m-90574853-2a09-419e-8ef3-cb815f1fb8af">10. doria patris et filio et spiritus sanctos</l>
+                <l xml:id="m-affca338-5a06-47d7-9ef7-fb2d9e1d23db" facs="#m-1a132750-8cbc-4ddd-bf26-40c0f6edd4df">he sicut erat in principio et none et simper et in saecula specu</l>
+                <l xml:id="m-852a365f-7c07-4b88-b999-7c0834363a88" facs="#m-f9840474-e105-4269-a0aa-73866d1fb84b">forum amend</l>
+                <l xml:id="m-35941024-118a-468e-aedf-a42526e44e1d" facs="#m-29a809ea-3c8e-4865-b028-2e9e2b9e8b6d">fhdoemini dominos quia in humiliate no</l>
+                <l xml:id="m-c2878d36-3574-4f58-90f9-84811c5e434d" facs="#m-72ea9909-073e-4be7-bb57-85c59bc98c4f">star memor fact nostril e u o u a e</l>
+                <l xml:id="m-b9e3a7ae-14cf-4a0a-ab91-f861daba5712" facs="#m-0d0fab11-f18d-4b1f-9386-41ef6d162bcd">i percussit aegyptum cum primogenitls eorum quoniam in</l>
+                <l xml:id="m-e7ef5d6e-a387-4140-8b80-7424bde8f698" facs="#m-2bc213e3-a5f9-49a0-a4d3-8c9fcdee4d7a">aeternum misericordia anus</l>
+                <l xml:id="m-705cb6b6-2c8a-42e2-95be-685da4c8ad7a" facs="#m-fc68d3e6-3f14-4b53-9e36-84973ed88c48">qui edixit israel de medio coram quoniam in aeternum mile</l>
+                <l xml:id="m-4178c0bd-da2c-4a4b-bbd1-7cae0075e7bb" facs="#m-102adf27-ebc5-4b8e-8ca1-06ad61e11b43">discordia just</l>
+                <l xml:id="m-d3e5bc78-8687-4446-953c-869ba35ec34f" facs="#m-c4c680ee-f327-41c6-baaf-bc69b4ee0721">in manu potentis et brachio exealso quoniam in aeternum</l>
+                <l xml:id="m-c752d320-97f9-4fcb-a13d-4a5d37463883" facs="#m-22358c54-b3c7-4db9-9771-e40bf33ab27c">misericordia anus</l>
+                <l xml:id="m-a974323a-b49e-49ac-9a42-4210792714ef" facs="#m-4dd64292-48fa-4e99-b0e9-a8dc322d47e1">qui divisi mare fabrum in divisions quoniam in aeternum</l>
+                <l xml:id="m-beacbf19-73d1-442a-8633-913654594d80" facs="#m-ade2325f-eb1b-487b-b190-f6b3168dec70">misericordia anus</l>
+                <l xml:id="m-6e7f0eeb-6233-43f3-bc60-cddd733f4876" facs="#m-6c05e220-6e5f-4715-87be-60c5a20984de">et edixit israel per medium opus quoniam in aeternum miseri</l>
+                <l xml:id="m-05cc3a9f-7ec4-4f86-896b-9db577cfb0f1" facs="#m-e21dc826-2bd7-4e9b-bb91-22f8622ae21d">cordi anus</l>
+                <l xml:id="m-c16ed71d-0b75-4b78-8ad9-c21a68837938" facs="#m-bed1f65e-01ad-4b97-9b67-cb9f90b8ce24">et excussit pharaonem et virtutem remus in mari rdbro:*quoniam</l>
+                <l xml:id="m-5d61443b-c67c-42f0-bbcf-c76e8e45319b" facs="#m-20e84db5-4878-4545-9c23-be642068e987">in aeternum mbericordia anus</l>
+                <l xml:id="m-6b3ec43d-57f0-4b07-9b89-9dc2cd202f74" facs="#m-cec00454-1a25-4fe1-85b9-37c3529c8cf9">qui traduxit populum sum per ademptum quoniam in aster</l>
+                <l xml:id="m-b67ed25d-bb42-45dd-a20e-e4fa2686c359" facs="#m-3a09076a-4a6c-4a3f-a9b8-5bafc985f737">num misericordia anus</l>
+                <l xml:id="m-4e2ec387-7d9d-492f-b844-f747d2997365" facs="#m-78fe9958-448f-47cd-9a57-ba3c552b2ae6">qui percussit rages mggnos:*quoniam in aeternum misericordia</l>
+                <l xml:id="m-66e6685c-128b-40f1-8bca-ff86d659474e" facs="#m-9aca6829-0dfc-4d42-b722-d88fa9fbde76">anus</l>
+                <l xml:id="m-e60c4bce-1e73-442f-8284-09cdff4c63d7" facs="#m-bcb34f2a-1833-4580-aee6-afb850bf48fd">et accidit rages fdrtes:*quoniam in aeternum misericordia anus</l>
+                <l xml:id="m-586d4ade-9b3d-47f9-8701-0c5a46087b59" facs="#m-04b8a760-edf8-4080-a6ea-75e5b0646de9">10. seton regem amorrhaeorum quoniam in aeternum miseri</l>
+                <l xml:id="m-07d97902-03a1-415d-80f8-109e5ec90e39" facs="#m-d2d308c5-d1ba-4359-b3a3-6602c0d2d475">cordi anus</l>
+                <l xml:id="m-f03a0c26-f466-4a4a-8ea2-c1078280cb77" facs="#m-513e26cd-cc6c-45ad-acf8-91e92bb3afba">he et o rage bean quoniam in aeternum misericordia jab</l>
+                <l xml:id="m-b9380839-a15f-489f-bd90-2e736093c492" facs="#m-0ecc3d81-5091-482f-a469-c63534c518ff">he et dedit terram eorum haer6ditatem quoniam in aeternum</l>
+                <l xml:id="m-0b157d27-39dd-4c87-ad26-8e7d36104d90" facs="#m-12419599-4fbb-4a16-88b0-e9a4ac8ecd49">misericordia just</l>
               </lg>
             </div>
           </section>

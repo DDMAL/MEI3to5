@@ -1,4 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0+Neumes"><meiHead>
     <fileDesc>
       <titleStmt>
@@ -8,8 +10,8 @@
     </fileDesc>
   </meiHead>
   <music>
-    <facsimile xml:id="m-bc75403e-b3af-4760-ae51-06bf45eaafb6">
-      <surface xml:id="m-17a35d8d-e2b3-4951-9d0e-1df11de2a605">
+    <facsimile xml:id="m-bc75403e-b3af-4760-ae51-06bf45eaafb6" type="transcription">
+      <surface xml:id="m-17a35d8d-e2b3-4951-9d0e-1df11de2a605" lrx="2174" lry="3542">
         <graphic xml:id="m-cb373c26-423b-454f-8225-41247d4915d3" target="0962_original_image.tiff" />
       </surface>
     </facsimile>

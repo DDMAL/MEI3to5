@@ -1,4 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="m-f5255996-d868-4b42-aaad-0152d3527861" meiversion="5.0+Neumes"><meiHead xml:id="m-43386927-2fd3-426c-9a2a-ee08ae59a436">
     <fileDesc xml:id="m-28c4a83c-c06a-45aa-98c4-66760e28e209">
       <titleStmt xml:id="m-d6a5198f-16ff-4547-95d2-c19d6be25afc">
@@ -8,8 +10,8 @@
     </fileDesc>
   </meiHead>
   <music xml:id="m-2efc109f-8c62-4462-a1ff-d1325d72f678">
-    <facsimile xml:id="m-97ef0a11-0922-4a8b-bb50-844691b70809">
-      <surface xml:id="m-97924743-c23b-443a-bc71-30f7805528ff">
+    <facsimile xml:id="m-97ef0a11-0922-4a8b-bb50-844691b70809" type="transcription">
+      <surface xml:id="m-97924743-c23b-443a-bc71-30f7805528ff" lrx="1900" lry="3068">
         <graphic xml:id="m-1ea2b2fa-ab39-4f28-833e-43a45ccce7ad" target="1060_original_image.tiff" />
         <zone lry="334" lrx="519" xml:id="m-8a1907ac-e8ed-438d-b300-ab7bd53ebb42" uly="273" ulx="362" />
         <zone lry="338" lrx="2126" xml:id="m-ce493bef-606c-40cd-b6aa-64228645ddb0" uly="268" ulx="1470" />
@@ -67,53 +69,53 @@
             <pb xml:id="m-d35541f9-b1eb-4334-a83a-d88c63a80db1" n="1060" />
             <div xml:id="m-e8016093-07fc-4e2d-8526-63b44888f164">
               <lg xml:id="m-2ac45402-4147-4ea6-b9b1-447b04eb2249">
-                <l xml:id="m-79eac32c-0262-47cf-87b4-5c7fbe5a6588" facs="m-8a1907ac-e8ed-438d-b300-ab7bd53ebb42">b</l>
-                <l xml:id="m-f223f904-47b5-4801-b429-d7c90e5f491d" facs="m-ce493bef-606c-40cd-b6aa-64228645ddb0">whit sundry</l>
-                <l xml:id="m-13c16c2b-ec64-4ef1-8d8b-f3f728b9f94c" facs="m-342ec3b2-c4d9-40e1-88c4-c5c63294b5ab">ab hwcp3tioiw th fi2gi0rt :*3 hom tobitmi tag wmldabtml</l>
-                <l xml:id="m-f73732bc-9a96-4304-ad61-736492e981c7" facs="m-bd032024-d50c-4845-9b29-507c5feae507">ascerdtmt mortis ct dcscebdtmt campi ir locum qtlcm fumo</l>
-                <l xml:id="m-67c6499a-09e3-4f3b-8e35-174f4dece55b" facs="m-5bc82f1d-0d78-4d77-b01b-e08f1b4d72dc">dish disc</l>
-                <l xml:id="m-31c32ec4-fc4a-47c4-9bf5-0da5e9a1addf" facs="m-0fb6381c-649a-49c0-b316-3483a3cc02e2">10, tefmhwm posuisti scm rod tf3mgfcdi4bhif ramo c0iwcf*</l>
-                <l xml:id="m-37b403ee-9135-4c09-9fc8-4d88158943b6" facs="m-165ebe18-b831-4446-b676-755724803b5a">telis opchrp tapf3m,</l>
-                <l xml:id="m-9078b711-c30e-4415-b505-7358081f82d8" facs="m-4b4482aa-0581-4cbe-a71b-c7d20af3986c">he qui mittis fontis ir corvajlibtls itch medium mortise</l>
-                <l xml:id="m-cfae7e6b-793d-46a8-aeae-f896d69a3694" facs="m-b105575b-25ee-48af-b46f-ed1e6ebd2404">m2r3hsibimt aqd3c,</l>
-                <l xml:id="m-a9cecb44-97d4-452e-8741-4bccf5684e6e" facs="m-a371888a-2d9d-4412-b4ae-623536720068">p potable comics bestir agâ£i cgspcctabtmt or3gfi ir o</l>
-                <l xml:id="m-b8398665-bc75-4806-a07a-3acf57458b70" facs="m-f5a53a77-bf63-441d-8fc3-02c39c29b2fb">13, sqpcf e vohicâ£cs caeli h3bitabtmt dc medio pctfaftim ddbimf</l>
-                <l xml:id="m-7d292c11-7009-46be-8875-a9a72916272f" facs="m-b340256a-153b-48aa-a3a9-944af6a2b762">voci</l>
-                <l xml:id="m-45b31506-d13a-40c2-8109-3b3b0e24e1e0" facs="m-6eed2860-f870-4662-8766-bf81900ad0c6">i rips montes dc sqpc5ofibqs sdis:* dc fâ£trtd opima dam</l>
-                <l xml:id="m-eab716e6-da09-4b1a-87f1-c9919d350a76" facs="m-57df5d44-72a0-44b8-835d-f97dc4d849d2">s3tiabhij t4pf3</l>
-                <l xml:id="m-1d96cd15-c316-44f1-a9b4-7e6cb10a4d4b" facs="m-f1e7e550-bf86-4a27-9ce3-3b48014e5e8b">15, pfodaccms fiebam jdmamis, t herbam evhljh homini</l>
-                <l xml:id="m-52d2fe21-a2da-4cc1-a112-d9e83a6be22c" facs="m-8d12aea9-a2d0-47f0-84c6-3e041ee13477">16, ut chairs dabam d raft ct visum lrctifo cf hominis</l>
-                <l xml:id="m-2f76dd10-3ea2-4bf2-97f7-47b06e5e75c4" facs="m-5e766341-d304-44f8-8aa6-bd94cbaa2834">17, ut cghil3fct fact id oleo t paris cop homines 6oiifipmct,</l>
-                <l xml:id="m-4b670953-2489-4d64-806b-e892598b7398" facs="m-d014c08c-fd62-4281-bb15-8ea0871cdb56">t s3tdf3badtdf hid can h t cedo liber mars partavit r lilac</l>
-                <l xml:id="m-b879ce1f-df79-4d98-bbb3-8451b9279ae9" facs="m-961cfc4a-4a42-4d6a-9802-4a32ca6a52c0">pass0fcs bidoabdbt:</l>
-                <l xml:id="m-198ce7ac-2e7f-417d-8182-14778086691e" facs="m-69a6475f-07b4-43de-8a7f-2678b5966027">49. hcfodii dotes dog st coetum :â mortis excels capis pete</l>
-                <l xml:id="m-4af56c80-89ae-4b83-9207-9fc2ec818c01" facs="m-da966f97-dd90-4ee8-8a19-295475e1aa67">fqfhgitlm hp6daciis.</l>
-                <l xml:id="m-d96c113e-a6d1-4f94-963b-d4cd6e8e5a97" facs="m-83fc9d2a-b79e-4681-8dca-66c3fdd450cf">c fecit hilum ir tampon sol cognovit 0ccdsrm slimy</l>
-                <l xml:id="m-498e2152-3984-43fc-9058-ebb9c175964c" facs="m-21f2a59a-86ec-46f3-97d2-1ea51364cf32">ll past tebo3s, ct fact st rogue id ipsa p3tf3rsibtmt modis</l>
-                <l xml:id="m-d16a5362-c012-48da-9fcc-1b58daebbcf2" facs="m-75158787-b6c0-4b32-973e-535cf43986e1">bishop silv3q,</l>
-                <l xml:id="m-882f7739-1edb-4914-abf4-269d31dc9b2e" facs="m-b20dbe8a-b0bd-4e2f-b959-4f7d6e647622">22, catuli lcoddm fdgior* t papi3ia ct qd3ef3rt deo essem</l>
-                <l xml:id="m-2d4f8602-a130-4a6c-b347-7e8a24b87e02" facs="m-9211335b-c047-4226-9bcb-26252e519083">sibi</l>
-                <l xml:id="m-54169044-a3ea-486c-8597-a53423923cc0" facs="m-a4522db4-7319-4f40-875f-77d47a14e0b1">23, outs st sod ct copgfcgati st ct ir cdbilibds stes colles</l>
-                <l xml:id="m-f5913de9-e29e-413f-bc96-36309b769350" facs="m-0252a36e-2e9e-4807-83eb-9edaa0f58075">bantam</l>
-                <l xml:id="m-1dbdde19-1f14-4b03-83ad-b3f8ba9455d8" facs="m-d09c4d3e-c2a8-40aa-8cc2-ecd8aa6307fe">ll exhibit homo rd optes sham ct d opcf3tiobcm she sir d</l>
-                <l xml:id="m-6637d84e-3d58-40b6-843b-bf6177b3854e" facs="m-247d0dd8-243a-445e-bf28-79eb91ccb641">vbspcâ£dm;</l>
-                <l xml:id="m-b58fb140-4d79-40ab-8735-cb43a03cedaa" facs="m-577b9304-98ec-4a66-aebd-fbe63c16ea52">fecisti implet st teâ£f3 possession td3,</l>
-                <l xml:id="m-5bd23ecf-f177-4705-aa79-981eba62fca7" facs="m-af2add06-5cee-4a11-be8b-dcbf72625421">n hoc me pdgmlm, ct smtiosdm madida illic xptili3,</l>
-                <l xml:id="m-45da18a8-43f5-4154-994a-7d3f288804dc" facs="m-5e3c4573-02e4-468c-8f3b-2e59e4151422">domum huh se bihdmis,</l>
-                <l xml:id="m-f872d3d4-9235-4e29-8852-7d51748efe22" facs="m-27b4daa9-c6a9-427a-8a65-54f6abc4d34a">27, animalia pqsillh cum magnis illic davis *emilebdrt,</l>
-                <l xml:id="m-dc83e76d-9014-4e7f-80c1-f9b9ab4ca62b" facs="m-c35ddb88-24f5-4d9c-b755-098ee4c43589">28, draco wish scm foedasti d ilhjdehddm i odor t</l>
-                <l xml:id="m-a1d7e722-75ce-43ad-87e6-11cd33a0a013" facs="m-802ef67e-0533-4956-aa8d-4f81e3f790f4">cxspectrdt t dis telis essem hi tampofc.</l>
-                <l xml:id="m-f39b9421-6a60-4621-b169-87b2672cbd2e" facs="m-b1b90fb8-b896-487e-8e4e-2d0b2f1be7fa">29, past t illis colligcbt 3pcfdhtc t madam tam ohio</l>
-                <l xml:id="m-4ee23167-d2dd-47f6-9bc1-8f8d745b6e97" facs="m-6e30547d-9961-45b3-b119-ed90030b95d9">impl0btluâ£ citato</l>
-                <l xml:id="m-15db30c5-190f-42c6-b6a4-f395fda80702" facs="m-43ac06a3-58f9-4ab7-9317-ac3c901aa5e4">coram t dhici0dl t id pthvcfcm stem fpltftabtdf,</l>
-                <l xml:id="m-2309bba2-2bfa-45c1-bb45-3ba22243b665" facs="m-976e0d83-8e49-4655-b0e4-5bc596cdb9eb">ll emits spifitdm tthmh t câ£obdbtdâ£ ct fcrovabis faciem</l>
-                <l xml:id="m-ed58e568-1e7f-4766-bf4b-6b5003da1bb1" facs="m-4502dc6a-a8e9-413c-9226-4d3384cc69ab">t4pf35</l>
-                <l xml:id="m-e54511a0-2eac-4ff9-b8ea-48d80302f553" facs="m-765074cd-3ac9-4cf6-ae1f-92444318691e">32, sit gloria domini ir srectlhhd lactabitdf domis ir opehbh3</l>
-                <l xml:id="m-005e74ed-8f14-41d4-8957-7eaf4a5fd603" facs="m-5e1c2e8a-1817-4c9b-bae9-c6c5c6dd4cba">stes</l>
-                <l xml:id="m-cc291fdf-6dc4-4ec8-8ee6-9178a31780e0" facs="m-41a4992d-42a8-47af-8ed0-539f215c39c6">33. qui respicit teff3m, ct facit eum tpomcâ£c:* qui tangit mohr pi</l>
-                <l xml:id="m-f948d06b-b3e1-4ee7-88eb-fabf089d3a58" facs="m-a6e670c0-310f-4d1c-b66a-24fcdd98f47a">fhmbdt,</l>
-                <l xml:id="m-4a9c16d6-56b7-400c-aa27-1ced914c5a16" facs="m-d7546500-6f4b-487f-83f5-163e7c22ae85">34, certabo domino i vita th psalm deo meo qiidmdiq sum</l>
-                <l xml:id="m-9d8241fc-effa-4d5a-95da-16221d9f52c2" facs="m-2bf304df-9082-4661-b7e0-968f0ce4efbb">35, bcardlhd sit ei cloqqhim maim diego fifo ducta hi dominos</l>
+                <l xml:id="m-79eac32c-0262-47cf-87b4-5c7fbe5a6588" facs="#m-8a1907ac-e8ed-438d-b300-ab7bd53ebb42">b</l>
+                <l xml:id="m-f223f904-47b5-4801-b429-d7c90e5f491d" facs="#m-ce493bef-606c-40cd-b6aa-64228645ddb0">whit sundry</l>
+                <l xml:id="m-13c16c2b-ec64-4ef1-8d8b-f3f728b9f94c" facs="#m-342ec3b2-c4d9-40e1-88c4-c5c63294b5ab">ab hwcp3tioiw th fi2gi0rt :*3 hom tobitmi tag wmldabtml</l>
+                <l xml:id="m-f73732bc-9a96-4304-ad61-736492e981c7" facs="#m-bd032024-d50c-4845-9b29-507c5feae507">ascerdtmt mortis ct dcscebdtmt campi ir locum qtlcm fumo</l>
+                <l xml:id="m-67c6499a-09e3-4f3b-8e35-174f4dece55b" facs="#m-5bc82f1d-0d78-4d77-b01b-e08f1b4d72dc">dish disc</l>
+                <l xml:id="m-31c32ec4-fc4a-47c4-9bf5-0da5e9a1addf" facs="#m-0fb6381c-649a-49c0-b316-3483a3cc02e2">10, tefmhwm posuisti scm rod tf3mgfcdi4bhif ramo c0iwcf*</l>
+                <l xml:id="m-37b403ee-9135-4c09-9fc8-4d88158943b6" facs="#m-165ebe18-b831-4446-b676-755724803b5a">telis opchrp tapf3m,</l>
+                <l xml:id="m-9078b711-c30e-4415-b505-7358081f82d8" facs="#m-4b4482aa-0581-4cbe-a71b-c7d20af3986c">he qui mittis fontis ir corvajlibtls itch medium mortise</l>
+                <l xml:id="m-cfae7e6b-793d-46a8-aeae-f896d69a3694" facs="#m-b105575b-25ee-48af-b46f-ed1e6ebd2404">m2r3hsibimt aqd3c,</l>
+                <l xml:id="m-a9cecb44-97d4-452e-8741-4bccf5684e6e" facs="#m-a371888a-2d9d-4412-b4ae-623536720068">p potable comics bestir agâ£i cgspcctabtmt or3gfi ir o</l>
+                <l xml:id="m-b8398665-bc75-4806-a07a-3acf57458b70" facs="#m-f5a53a77-bf63-441d-8fc3-02c39c29b2fb">13, sqpcf e vohicâ£cs caeli h3bitabtmt dc medio pctfaftim ddbimf</l>
+                <l xml:id="m-7d292c11-7009-46be-8875-a9a72916272f" facs="#m-b340256a-153b-48aa-a3a9-944af6a2b762">voci</l>
+                <l xml:id="m-45b31506-d13a-40c2-8109-3b3b0e24e1e0" facs="#m-6eed2860-f870-4662-8766-bf81900ad0c6">i rips montes dc sqpc5ofibqs sdis:* dc fâ£trtd opima dam</l>
+                <l xml:id="m-eab716e6-da09-4b1a-87f1-c9919d350a76" facs="#m-57df5d44-72a0-44b8-835d-f97dc4d849d2">s3tiabhij t4pf3</l>
+                <l xml:id="m-1d96cd15-c316-44f1-a9b4-7e6cb10a4d4b" facs="#m-f1e7e550-bf86-4a27-9ce3-3b48014e5e8b">15, pfodaccms fiebam jdmamis, t herbam evhljh homini</l>
+                <l xml:id="m-52d2fe21-a2da-4cc1-a112-d9e83a6be22c" facs="#m-8d12aea9-a2d0-47f0-84c6-3e041ee13477">16, ut chairs dabam d raft ct visum lrctifo cf hominis</l>
+                <l xml:id="m-2f76dd10-3ea2-4bf2-97f7-47b06e5e75c4" facs="#m-5e766341-d304-44f8-8aa6-bd94cbaa2834">17, ut cghil3fct fact id oleo t paris cop homines 6oiifipmct,</l>
+                <l xml:id="m-4b670953-2489-4d64-806b-e892598b7398" facs="#m-d014c08c-fd62-4281-bb15-8ea0871cdb56">t s3tdf3badtdf hid can h t cedo liber mars partavit r lilac</l>
+                <l xml:id="m-b879ce1f-df79-4d98-bbb3-8451b9279ae9" facs="#m-961cfc4a-4a42-4d6a-9802-4a32ca6a52c0">pass0fcs bidoabdbt:</l>
+                <l xml:id="m-198ce7ac-2e7f-417d-8182-14778086691e" facs="#m-69a6475f-07b4-43de-8a7f-2678b5966027">49. hcfodii dotes dog st coetum :â mortis excels capis pete</l>
+                <l xml:id="m-4af56c80-89ae-4b83-9207-9fc2ec818c01" facs="#m-da966f97-dd90-4ee8-8a19-295475e1aa67">fqfhgitlm hp6daciis.</l>
+                <l xml:id="m-d96c113e-a6d1-4f94-963b-d4cd6e8e5a97" facs="#m-83fc9d2a-b79e-4681-8dca-66c3fdd450cf">c fecit hilum ir tampon sol cognovit 0ccdsrm slimy</l>
+                <l xml:id="m-498e2152-3984-43fc-9058-ebb9c175964c" facs="#m-21f2a59a-86ec-46f3-97d2-1ea51364cf32">ll past tebo3s, ct fact st rogue id ipsa p3tf3rsibtmt modis</l>
+                <l xml:id="m-d16a5362-c012-48da-9fcc-1b58daebbcf2" facs="#m-75158787-b6c0-4b32-973e-535cf43986e1">bishop silv3q,</l>
+                <l xml:id="m-882f7739-1edb-4914-abf4-269d31dc9b2e" facs="#m-b20dbe8a-b0bd-4e2f-b959-4f7d6e647622">22, catuli lcoddm fdgior* t papi3ia ct qd3ef3rt deo essem</l>
+                <l xml:id="m-2d4f8602-a130-4a6c-b347-7e8a24b87e02" facs="#m-9211335b-c047-4226-9bcb-26252e519083">sibi</l>
+                <l xml:id="m-54169044-a3ea-486c-8597-a53423923cc0" facs="#m-a4522db4-7319-4f40-875f-77d47a14e0b1">23, outs st sod ct copgfcgati st ct ir cdbilibds stes colles</l>
+                <l xml:id="m-f5913de9-e29e-413f-bc96-36309b769350" facs="#m-0252a36e-2e9e-4807-83eb-9edaa0f58075">bantam</l>
+                <l xml:id="m-1dbdde19-1f14-4b03-83ad-b3f8ba9455d8" facs="#m-d09c4d3e-c2a8-40aa-8cc2-ecd8aa6307fe">ll exhibit homo rd optes sham ct d opcf3tiobcm she sir d</l>
+                <l xml:id="m-6637d84e-3d58-40b6-843b-bf6177b3854e" facs="#m-247d0dd8-243a-445e-bf28-79eb91ccb641">vbspcâ£dm;</l>
+                <l xml:id="m-b58fb140-4d79-40ab-8735-cb43a03cedaa" facs="#m-577b9304-98ec-4a66-aebd-fbe63c16ea52">fecisti implet st teâ£f3 possession td3,</l>
+                <l xml:id="m-5bd23ecf-f177-4705-aa79-981eba62fca7" facs="#m-af2add06-5cee-4a11-be8b-dcbf72625421">n hoc me pdgmlm, ct smtiosdm madida illic xptili3,</l>
+                <l xml:id="m-45da18a8-43f5-4154-994a-7d3f288804dc" facs="#m-5e3c4573-02e4-468c-8f3b-2e59e4151422">domum huh se bihdmis,</l>
+                <l xml:id="m-f872d3d4-9235-4e29-8852-7d51748efe22" facs="#m-27b4daa9-c6a9-427a-8a65-54f6abc4d34a">27, animalia pqsillh cum magnis illic davis *emilebdrt,</l>
+                <l xml:id="m-dc83e76d-9014-4e7f-80c1-f9b9ab4ca62b" facs="#m-c35ddb88-24f5-4d9c-b755-098ee4c43589">28, draco wish scm foedasti d ilhjdehddm i odor t</l>
+                <l xml:id="m-a1d7e722-75ce-43ad-87e6-11cd33a0a013" facs="#m-802ef67e-0533-4956-aa8d-4f81e3f790f4">cxspectrdt t dis telis essem hi tampofc.</l>
+                <l xml:id="m-f39b9421-6a60-4621-b169-87b2672cbd2e" facs="#m-b1b90fb8-b896-487e-8e4e-2d0b2f1be7fa">29, past t illis colligcbt 3pcfdhtc t madam tam ohio</l>
+                <l xml:id="m-4ee23167-d2dd-47f6-9bc1-8f8d745b6e97" facs="#m-6e30547d-9961-45b3-b119-ed90030b95d9">impl0btluâ£ citato</l>
+                <l xml:id="m-15db30c5-190f-42c6-b6a4-f395fda80702" facs="#m-43ac06a3-58f9-4ab7-9317-ac3c901aa5e4">coram t dhici0dl t id pthvcfcm stem fpltftabtdf,</l>
+                <l xml:id="m-2309bba2-2bfa-45c1-bb45-3ba22243b665" facs="#m-976e0d83-8e49-4655-b0e4-5bc596cdb9eb">ll emits spifitdm tthmh t câ£obdbtdâ£ ct fcrovabis faciem</l>
+                <l xml:id="m-ed58e568-1e7f-4766-bf4b-6b5003da1bb1" facs="#m-4502dc6a-a8e9-413c-9226-4d3384cc69ab">t4pf35</l>
+                <l xml:id="m-e54511a0-2eac-4ff9-b8ea-48d80302f553" facs="#m-765074cd-3ac9-4cf6-ae1f-92444318691e">32, sit gloria domini ir srectlhhd lactabitdf domis ir opehbh3</l>
+                <l xml:id="m-005e74ed-8f14-41d4-8957-7eaf4a5fd603" facs="#m-5e1c2e8a-1817-4c9b-bae9-c6c5c6dd4cba">stes</l>
+                <l xml:id="m-cc291fdf-6dc4-4ec8-8ee6-9178a31780e0" facs="#m-41a4992d-42a8-47af-8ed0-539f215c39c6">33. qui respicit teff3m, ct facit eum tpomcâ£c:* qui tangit mohr pi</l>
+                <l xml:id="m-f948d06b-b3e1-4ee7-88eb-fabf089d3a58" facs="#m-a6e670c0-310f-4d1c-b66a-24fcdd98f47a">fhmbdt,</l>
+                <l xml:id="m-4a9c16d6-56b7-400c-aa27-1ced914c5a16" facs="#m-d7546500-6f4b-487f-83f5-163e7c22ae85">34, certabo domino i vita th psalm deo meo qiidmdiq sum</l>
+                <l xml:id="m-9d8241fc-effa-4d5a-95da-16221d9f52c2" facs="#m-2bf304df-9082-4661-b7e0-968f0ce4efbb">35, bcardlhd sit ei cloqqhim maim diego fifo ducta hi dominos</l>
               </lg>
             </div>
           </section>
