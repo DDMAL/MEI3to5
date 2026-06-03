@@ -147,7 +147,8 @@ def main(filename):
 
 
   
-    new_root = ET.Element(root.tag)
+    new_root = ET.Element(root.tag, root.attrib)
+    new_root.text = root.text
     stack = [(new_root, root)]  # stack of (new_element, old_element) pairs
 
     while stack:
@@ -163,7 +164,7 @@ def main(filename):
             if tag.endswith("neume"): #rename some others
                 tag = "syllable"
             elif tag.endswith("nc"):
-                tag = "neume"    
+                tag = "neume"
             elif tag.endswith("note"):
              tag = "nc"
             if tag.endswith("apisema"):
@@ -173,8 +174,10 @@ def main(filename):
 
 
             new_child = ET.Element(tag, child.attrib)
+            new_child.text = child.text
+            new_child.tail = child.tail
             new_element.append(new_child)
             stack.append((new_child, child))
 
     new_tree = ET.ElementTree(new_root)
-    new_tree.write(filename[:-4] + "NEW2.mei", encoding="unicode", xml_declaration=True)
+    new_tree.write(filename[:-4] + " - mei5.mei", encoding="unicode", xml_declaration=True)
